@@ -1,0 +1,29 @@
+<svg width="800" height="360" viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FairQuiz">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#14532d"/><stop offset="100%" stop-color="#16a34a"/>
+</linearGradient>
+<style>
+.title { font: 800 42px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+.desc { font: 500 23px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #e2e8f0; }
+.pill { font: 700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+.badge { font: 800 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; letter-spacing: 2px; }
+.mono { font: 800 40px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+</style>
+</defs>
+<rect width="800" height="360" rx="28" fill="url(#bg)"/>
+<circle cx="720" cy="-30" r="170" fill="#ffffff" opacity="0.10" style="animation: floaty 7s ease-in-out infinite"/>
+<circle cx="770" cy="300" r="110" fill="#ffffff" opacity="0.08" style="animation: floaty 6s ease-in-out infinite"/>
+<g fill="#ffffff" opacity="0.30">
+<circle cx="620" cy="150" r="2.6"/><circle cx="620" cy="180" r="2.6"/><circle cx="620" cy="210" r="2.6"/><circle cx="620" cy="240" r="2.6"/><circle cx="650" cy="150" r="2.6"/><circle cx="650" cy="180" r="2.6"/><circle cx="650" cy="210" r="2.6"/><circle cx="650" cy="240" r="2.6"/><circle cx="680" cy="150" r="2.6"/><circle cx="680" cy="180" r="2.6"/><circle cx="680" cy="210" r="2.6"/><circle cx="680" cy="240" r="2.6"/><circle cx="710" cy="150" r="2.6"/><circle cx="710" cy="180" r="2.6"/><circle cx="710" cy="210" r="2.6"/><circle cx="710" cy="240" r="2.6"/><circle cx="740" cy="150" r="2.6"/><circle cx="740" cy="180" r="2.6"/><circle cx="740" cy="210" r="2.6"/><circle cx="740" cy="240" r="2.6"/>
+</g>
+<rect x="44" y="40" width="84" height="84" rx="22" fill="#ffffff" opacity="0.20"/>
+<text class="mono" x="86" y="96" text-anchor="middle">FQ</text>
+<rect x="636" y="36" width="120" height="38" rx="19" fill="#16a34a"/>
+<circle cx="662" cy="55" r="7" fill="#ffffff"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+<text class="badge" x="678" y="62">LIVE</text>
+<text class="title" x="44" y="172">FairQuiz</text>
+<text class="desc" x="44" y="196">Live quiz platform for teachers &amp; students,</text><text class="desc" x="44" y="228">tested with real classes. Resumable attempts,</text><text class="desc" x="44" y="260">verified sign-in, PDF result reports.</text>
+<rect x="44" y="282" width="99.5" height="36" rx="18" fill="#ffffff" opacity="0.18"/><text class="pill" x="93.75" y="306" text-anchor="middle">Next.js</text><rect x="157.5" y="282" width="131.0" height="36" rx="18" fill="#ffffff" opacity="0.18"/><text class="pill" x="223.0" y="306" text-anchor="middle">TypeScript</text><rect x="302.5" y="282" width="131.0" height="36" rx="18" fill="#ffffff" opacity="0.18"/><text class="pill" x="368.0" y="306" text-anchor="middle">PostgreSQL</text>
+</svg>
