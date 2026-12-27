@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:1d4ed8,100:0ea5e9&height=230&section=header&text=Danish%20Butt&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%26%20Next.js&descAlignY=60&descSize=20" width="100%" alt="Danish Butt — Full-Stack Developer" />
+<img src="./banner-586.png" width="100%" alt="Danish Butt" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0284C7&center=true&vCenter=true&width=680&lines=I+build+dashboards%2C+MVPs+%26+business+systems;Real+products%2C+clean+code%2C+shipped+live;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+TypeScript" alt="What I build" />
 
@@ -96,8 +96,6 @@ My personal portfolio — selected projects, experience and the fastest way to s
 - Available for remote freelance work — reach me on [LinkedIn](https://www.linkedin.com/in/danishbutt586) or through my [portfolio](https://danish-butt.vercel.app)
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,55:1d4ed8,100:0f172a&height=110&section=footer" width="100%" alt="" />
 
 **Let's build something real.**
 
